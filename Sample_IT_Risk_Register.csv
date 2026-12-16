@@ -1,0 +1,5 @@
+Risk_ID,Domain,Risk_Description,Likelihood_1_to_5,Impact_1_to_5,Control_Effectiveness_Pct,Mitigation_Owner,Target_Closure_Date
+RSK-001,Logical Access,Excessive privileged access on core banking database,4,5,60,IT Infrastructure Head,2026-12-31
+RSK-002,Vendor Risk,Critical payment gateway vendor lacks recent SOC 2 Type II report,3,5,40,TPRM Lead,2027-01-15
+RSK-003,Cyber Resilience,Delayed critical security patching on internet-facing servers,4,4,75,InfoSec Operations,2026-12-25
+RSK-004,Change Management,Emergency production changes deployed without post-facto CAB approval,3,4,50,Release Manager,2027-01-30
